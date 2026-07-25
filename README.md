@@ -1,33 +1,25 @@
 # 🎓 CGPA Calculator
 
-A simple, responsive, and user-friendly web application that helps students calculate their **Cumulative Grade Point Average (CGPA)** quickly and accurately. Built using **HTML, CSS, and JavaScript**, the application provides an intuitive interface for entering semester GPAs and instantly calculating the overall CGPA.
+A responsive and user-friendly **CGPA Calculator** built using **HTML, CSS, and JavaScript**. It helps students calculate their CGPA quickly and accurately with a clean interface and instant results.
 
 ## 🌐 Live Demo
 
-**Website:** https://nafeel0403.github.io/CGPA_CALCULATOR/
-
----
-
-## 📖 About
-
-The CGPA Calculator is designed to simplify academic grade calculations for students. Instead of manually computing averages, users can enter their semester GPAs and receive their cumulative CGPA instantly. The application features a clean interface, responsive design, and real-time calculation.
+👉 https://cgpa-calculator-omega-silk.vercel.app/
 
 ---
 
 ## ✨ Features
 
-- 🎓 Calculate Overall CGPA
-- 📝 Enter Semester-wise GPA
-- ⚡ Instant Calculation
-- 📱 Fully Responsive Design
-- 🎨 Clean and Modern User Interface
-- 🚀 Fast and Lightweight
-- 🌐 Works on All Modern Browsers
-- 💻 No Installation Required
+- 📊 Calculate CGPA instantly
+- 📝 Easy grade and credit input
+- ⚡ Real-time calculation
+- 📱 Fully responsive design
+- 🎨 Clean and modern user interface
+- 🔄 Reset and recalculate anytime
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
 - HTML5
 - CSS3
@@ -35,15 +27,14 @@ The CGPA Calculator is designed to simplify academic grade calculations for stud
 
 ---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
-CGPA_CALCULATOR/
+CGPA-Calculator/
 │── index.html
 │── style.css
 │── script.js
-│── assets/
-└── README.md
+└── assets/
 ```
 
 ---
@@ -56,65 +47,42 @@ CGPA_CALCULATOR/
 git clone https://github.com/NAFEEL0403/CGPA_CALCULATOR.git
 ```
 
-### Run Locally
+### Run the Project
 
-1. Clone the repository.
-2. Open the project folder.
-3. Launch `index.html` in your preferred browser.
+Open the project folder and launch `index.html` in your preferred web browser.
 
 ---
 
-## 🎯 Highlights
+## 🎯 Learning Outcomes
 
-- Easy-to-use interface
-- Real-time CGPA calculation
-- Responsive design for desktop and mobile
-- Beginner-friendly project
-- Lightweight and fast performance
-
----
-
-## 📚 Learning Outcomes
-
-This project helped improve my understanding of:
-
-- HTML5 Structure
-- CSS3 Styling
-- JavaScript Logic
-- DOM Manipulation
-- Responsive Web Design
-- User Interface Design
+- Built an interactive calculator using JavaScript
+- Practiced DOM manipulation and event handling
+- Improved responsive web design skills
+- Implemented mathematical calculations efficiently
+- Enhanced user experience with a simple interface
 
 ---
 
 ## 🔮 Future Enhancements
 
-- SGPA Calculator
-- Percentage Converter
-- Grade Prediction
-- Semester Credit Management
-- Save Calculation History
-- PDF Report Generation
-- Dark Mode Support
-- Multiple University Grading Systems
+- 📚 Multi-semester CGPA calculation
+- 🎯 Target CGPA prediction
+- 📈 Grade analytics and performance tracking
+- 💾 Save calculation history
+- 📤 Export results as PDF/Image
+- 🌙 Dark mode support
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developed By
 
 **Nafeel Aohamed N**
 
-- GitHub: https://github.com/NAFEEL0403
-- Portfolio: https://nafeel0403.github.io/
+Computer Science Engineering Student  
+Full Stack Developer
 
 ---
 
 ## ⭐ Support
 
-If you found this project useful, please consider giving it a ⭐ Star on GitHub.
-
----
-
-## 📄 License
-
-This project is developed for educational and portfolio purposes.
+If you found this project useful, don't forget to ⭐ **star the repository** on GitHub!
